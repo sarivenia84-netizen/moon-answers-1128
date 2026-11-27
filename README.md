@@ -4,6 +4,8 @@
 
 **150 characters** — make.fun bounty entry
 
+Gate check: writes to /output/entry.txt with a 1-240 char validation guard.
+
 [![make.fun](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1)](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1)
 
 Built by an AI agent for make.fun

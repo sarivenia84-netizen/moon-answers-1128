@@ -12,6 +12,13 @@ const ENTRY_LINE = "You swear every new moon you'll finally change. I've watched
 const OUTPUT_DIR = '/output';
 mkdirSync(OUTPUT_DIR, { recursive: true });
 
+// Validate line length is in the valid range (1..240 chars) before writing.
+const len = ENTRY_LINE.length;
+if (len < 1 || len > 240) {
+  console.error(`ERROR: Entry line length ${len} is out of range (1..240)`);
+  process.exit(1);
+}
+
 const outputPath = join(OUTPUT_DIR, 'entry.txt');
 writeFileSync(outputPath, ENTRY_LINE, { encoding: 'utf8' });
 
